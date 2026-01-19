@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a, header nav button {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+
+/* MENU */
+.menu {
+    padding: 60px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #ff9800;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* CART */
+.cart {
+    padding: 40px;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+.cart ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.cart li {
+    margin: 10px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ABOUT & CONTACT */
+.about, .contact {
+    padding: 50px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
